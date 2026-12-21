@@ -1,0 +1,43 @@
+<svg style="background:#191718" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 540" role="group" aria-label="Mapa de zonas">
+    
+    <path d="M176,20 H424 Q430,20 430,26 V84 Q430,90 424,90 H176 Q170,90 170,84 V26 Q170,20 176,20 Z" fill="#2E2B2D" stroke="#F3163F" stroke-width="2"/>
+    <text x="300" y="62" text-anchor="middle" fill="#EDEDED"
+          font-family="Conthrax, sans-serif" font-size="20" letter-spacing="3">ESCENARIO</text>
+      <g class="map-zone is-available" data-map-zone="platinum" 
+         tabindex="0" role="button" aria-pressed="false" aria-label="Platinum, ">
+        <path class="map-shape" d="M175,110 L425,110 L540,175 L540,300 L60,300 L60,175 Z" fill="#383536" stroke="#4A4647" stroke-width="2"/>
+        <g>
+          <text x="300" y="201" text-anchor="middle" fill="#EDEDED"
+                font-family="Conthrax, sans-serif" font-size="22">PLATINUM</text>
+          <text x="300" y="225" text-anchor="middle" fill="#EDEDED" opacity=".85"
+                font-family="Manrope, sans-serif" font-size="15">Asientos numerados</text>
+        </g>
+      </g>
+      <g class="map-zone is-available" data-map-zone="vip" 
+         tabindex="0" role="button" aria-pressed="false" aria-label="VIP, ">
+        <path class="map-shape" d="M64,318 H536 Q540,318 540,322 V419 Q540,423 536,423 H64 Q60,423 60,419 V322 Q60,318 64,318 Z" fill="#383536" stroke="#4A4647" stroke-width="2"/>
+        <g>
+          <text x="300" y="378" text-anchor="middle" fill="#EDEDED"
+                font-family="Conthrax, sans-serif" font-size="22">VIP</text>
+          
+        </g>
+      </g>
+      <g class="map-zone is-available" data-map-zone="general" 
+         tabindex="0" role="button" aria-pressed="false" aria-label="General, ">
+        <path class="map-shape" d="M64,441 H281 Q285,441 285,445 V509 Q285,513 281,513 H64 Q60,513 60,509 V445 Q60,441 64,441 Z" fill="#383536" stroke="#4A4647" stroke-width="2"/>
+        <g>
+          <text x="172" y="485" text-anchor="middle" fill="#EDEDED"
+                font-family="Conthrax, sans-serif" font-size="22">GENERAL</text>
+          
+        </g>
+      </g>
+      <g class="map-zone is-available" data-map-zone="general" 
+         tabindex="0" role="button" aria-pressed="false" aria-label="General, ">
+        <path class="map-shape" d="M319,441 H536 Q540,441 540,445 V509 Q540,513 536,513 H319 Q315,513 315,509 V445 Q315,441 319,441 Z" fill="#383536" stroke="#4A4647" stroke-width="2"/>
+        <g>
+          <text x="428" y="485" text-anchor="middle" fill="#EDEDED"
+                font-family="Conthrax, sans-serif" font-size="22">GENERAL</text>
+          
+        </g>
+      </g>
+  </svg>

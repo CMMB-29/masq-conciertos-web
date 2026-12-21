@@ -1,0 +1,33 @@
+<svg style="background:#191718" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 560" role="group" aria-label="Mapa de zonas">
+    
+    <path d="M154,20 H446 Q450,20 450,24 V72 Q450,76 446,76 H154 Q150,76 150,72 V24 Q150,20 154,20 Z" fill="#2E2B2D" stroke="#F3163F" stroke-width="2"/>
+    <text x="300" y="56" text-anchor="middle" fill="#EDEDED"
+          font-family="Conthrax, sans-serif" font-size="20" letter-spacing="3">ESCENARIO</text>
+      <g class="map-zone is-available" data-map-zone="platinum" 
+         tabindex="0" role="button" aria-pressed="false" aria-label="Platinum, ">
+        <path class="map-shape" d="M140,100 L460,100 L475,230 L125,230 Z" fill="#383536" stroke="#4A4647" stroke-width="2"/>
+        <g>
+          <text x="300" y="173" text-anchor="middle" fill="#EDEDED"
+                font-family="Conthrax, sans-serif" font-size="22">PLATINUM</text>
+          
+        </g>
+      </g>
+      <g class="map-zone is-available" data-map-zone="vip" 
+         tabindex="0" role="button" aria-pressed="false" aria-label="VIP, ">
+        <path class="map-shape" d="M120,250 L480,250 L495,380 L105,380 Z" fill="#383536" stroke="#4A4647" stroke-width="2"/>
+        <g>
+          <text x="300" y="323" text-anchor="middle" fill="#EDEDED"
+                font-family="Conthrax, sans-serif" font-size="22">VIP</text>
+          
+        </g>
+      </g>
+      <g class="map-zone is-available" data-map-zone="tribuna" 
+         tabindex="0" role="button" aria-pressed="false" aria-label="Tribuna, ">
+        <path class="map-shape" d="M100,400 L500,400 L515,530 L85,530 Z" fill="#383536" stroke="#4A4647" stroke-width="2"/>
+        <g>
+          <text x="300" y="473" text-anchor="middle" fill="#EDEDED"
+                font-family="Conthrax, sans-serif" font-size="22">TRIBUNA</text>
+          
+        </g>
+      </g>
+  </svg>

@@ -1,0 +1,54 @@
+<svg style="background:#191718" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 690" role="group" aria-label="Mapa de zonas">
+    <path d="M250,20 H250 Q480,20 480,250 V440 Q480,670 250,670 H250 Q20,670 20,440 V250 Q20,20 250,20 Z" fill="#1C1A1B" stroke="#2E2B2D" stroke-width="2"/>
+    <path d="M181,105 H319 Q325,105 325,111 V169 Q325,175 319,175 H181 Q175,175 175,169 V111 Q175,105 181,105 Z" fill="#2E2B2D" stroke="#F3163F" stroke-width="2"/>
+    <text x="250" y="146" text-anchor="middle" fill="#EDEDED"
+          font-family="Conthrax, sans-serif" font-size="16" letter-spacing="3">ESCENARIO</text>
+      <g class="map-zone is-available" data-map-zone="platinum" 
+         tabindex="0" role="button" aria-pressed="false" aria-label="Platinum, ">
+        <path class="map-shape" d="M175,195 L325,195 L325,440 A75,34 0 0 0 175,440 Z" fill="#383536" stroke="#4A4647" stroke-width="2"/>
+        <g>
+          <text x="250" y="316" text-anchor="middle" fill="#EDEDED"
+                font-family="Conthrax, sans-serif" font-size="18">PLATINUM</text>
+          <text x="250" y="340" text-anchor="middle" fill="#EDEDED" opacity=".85"
+                font-family="Manrope, sans-serif" font-size="15">Numerado</text>
+        </g>
+      </g>
+      <g class="map-zone is-available" data-map-zone="vip" 
+         tabindex="0" role="button" aria-pressed="false" aria-label="VIP, ">
+        <path class="map-shape" d="M175,452 A75,34 0 0 1 325,452 L325,480 A75,75 0 0 1 175,480 Z" fill="#383536" stroke="#4A4647" stroke-width="2"/>
+        <g>
+          <text x="250" y="500" text-anchor="middle" fill="#EDEDED"
+                font-family="Conthrax, sans-serif" font-size="22">VIP</text>
+          
+        </g>
+      </g>
+      <g class="map-zone is-available" data-map-zone="oriente" 
+         tabindex="0" role="button" aria-pressed="false" aria-label="Oriente, ">
+        <path class="map-shape" d="M68,240 H151 Q157,240 157,246 V479 Q157,485 151,485 H68 Q62,485 62,479 V246 Q62,240 68,240 Z" fill="#383536" stroke="#4A4647" stroke-width="2"/>
+        <g transform="rotate(-90 110 362)">
+          <text x="110" y="358" text-anchor="middle" fill="#EDEDED"
+                font-family="Conthrax, sans-serif" font-size="22">ORIENTE</text>
+          <text x="110" y="382" text-anchor="middle" fill="#EDEDED" opacity=".85"
+                font-family="Manrope, sans-serif" font-size="15">Numerado</text>
+        </g>
+      </g>
+      <g class="map-zone is-available" data-map-zone="occidente" 
+         tabindex="0" role="button" aria-pressed="false" aria-label="Occidente, ">
+        <path class="map-shape" d="M349,240 H432 Q438,240 438,246 V479 Q438,485 432,485 H349 Q343,485 343,479 V246 Q343,240 349,240 Z" fill="#383536" stroke="#4A4647" stroke-width="2"/>
+        <g transform="rotate(90 390 362)">
+          <text x="390" y="358" text-anchor="middle" fill="#EDEDED"
+                font-family="Conthrax, sans-serif" font-size="22">OCCIDENTE</text>
+          <text x="390" y="382" text-anchor="middle" fill="#EDEDED" opacity=".85"
+                font-family="Manrope, sans-serif" font-size="15">Numerado</text>
+        </g>
+      </g>
+      <g class="map-zone is-available" data-map-zone="tribuna" 
+         tabindex="0" role="button" aria-pressed="false" aria-label="Tribuna, ">
+        <path class="map-shape" d="M42,500 L163,500 A87,87 0 0 0 337,500 L458,500 A208,160 0 0 1 42,500 Z" fill="#383536" stroke="#4A4647" stroke-width="2"/>
+        <g>
+          <text x="250" y="620" text-anchor="middle" fill="#EDEDED"
+                font-family="Conthrax, sans-serif" font-size="22">TRIBUNA</text>
+          
+        </g>
+      </g>
+  </svg>

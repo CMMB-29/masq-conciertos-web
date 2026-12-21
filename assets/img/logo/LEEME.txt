@@ -1,0 +1,23 @@
+LOGOS +Q CONCIERTOS
+
+Versiones web (SVG, vectorizados desde los PNG oficiales RGB)
+  logo-horizontal*.svg   Símbolo + nombre en línea  → header, footer
+  logo-principal*.svg    Símbolo arriba, nombre abajo → portadas, redes, pantallas de carga
+  isotipo*.svg           Solo el símbolo (logo simplificado) → favicon, header móvil, hero
+
+Colores de cada versión
+  (sin sufijo)  Scarlet #F3163F        → sobre fondo oscuro
+  -claro        Bright Gray #EDEDED    → sobre fondo oscuro o rojo
+  -oscuro       Eerie Black #191718    → sobre fondo claro
+  -negro        Negro puro #000000     → monocromático, sobre fondo claro
+  -blanco       Blanco puro #FFFFFF    → monocromático, sobre fondo oscuro
+  -bicolor      Scarlet + Eerie Black  → sobre fondo claro
+
+Iconos: favicon.svg, apple-touch-icon.png, icon-192.png, icon-512.png, site.webmanifest
+(el favicon.ico va en la raíz del proyecto)
+
+originales/  Archivos entregados por el diseñador, sin modificar:
+  LOGO RGB/          para pantalla (web, redes)
+  LOGO CMYK/         para imprenta
+  LOGO MONOCROMÁTICO/ versiones en negro y blanco
+Esta carpeta no la usa la página; puedes excluirla al publicar para que pese menos.

@@ -1,0 +1,30 @@
+<svg style="background:#191718" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="group" aria-label="Mapa de zonas">
+    
+    <path d="M174,20 H426 Q430,20 430,24 V96 Q430,100 426,100 H174 Q170,100 170,96 V24 Q170,20 174,20 Z" fill="#2E2B2D" stroke="#F3163F" stroke-width="2"/>
+    <text x="300" y="67" text-anchor="middle" fill="#EDEDED"
+          font-family="Conthrax, sans-serif" font-size="20" letter-spacing="3">ESCENARIO</text>
+      <g class="map-zone is-available" data-map-zone="campo-a" 
+         tabindex="0" role="button" aria-pressed="false" aria-label="Campo A, ">
+        <path class="map-shape" d="M44,122 H556 Q560,122 560,126 V398 Q560,402 556,402 H44 Q40,402 40,398 V126 Q40,122 44,122 Z" fill="#383536" stroke="#4A4647" stroke-width="2"/>
+        <g>
+          <text x="300" y="270" text-anchor="middle" fill="#EDEDED"
+                font-family="Conthrax, sans-serif" font-size="22">CAMPO A</text>
+          
+        </g>
+      </g>
+      <g class="map-zone is-available" data-map-zone="campo-b" 
+         tabindex="0" role="button" aria-pressed="false" aria-label="Campo B, ">
+        <path class="map-shape" d="M44,422 H556 Q560,422 560,426 V688 Q560,692 556,692 H44 Q40,692 40,688 V426 Q40,422 44,422 Z" fill="#383536" stroke="#4A4647" stroke-width="2"/>
+        <g>
+          <text x="300" y="565" text-anchor="middle" fill="#EDEDED"
+                font-family="Conthrax, sans-serif" font-size="22">CAMPO B</text>
+          
+        </g>
+      </g>
+    <g aria-label="Zona accesible para silla de ruedas">
+      <rect x="518" y="360" width="24" height="24" rx="4" fill="#EDEDED"/>
+      <circle cx="531" cy="365.5" r="2.2" fill="#191718"/>
+      <path d="M530 368.5 v6 h5 l2.5 5 M530 371.5 h4.5 M527.5 372 a5.2 5.2 0 1 0 6.5 7"
+            fill="none" stroke="#191718" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </svg>

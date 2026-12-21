@@ -1,0 +1,27 @@
+/* Estilos propios que no cubre Tailwind */
+
+/* Fuente de marca: Conthrax SemiBold (títulos, menú, botones, precios) */
+@font-face {
+  font-family: 'Conthrax';
+  src: url('../assets/fonts/Conthrax-SemiBold.woff2') format('woff2'),
+       url('../assets/fonts/Conthrax-SemiBold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+.scrim-dark { background: linear-gradient(180deg, rgba(25,23,24,.55) 0%, rgba(25,23,24,.78) 60%, #191718 100%); }
+.glass-dark { background: rgba(37,35,36,.6); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(74,70,71,.25); }
+.scarlet-glow { box-shadow: 0 0 32px rgba(243,22,63,.45); }
+:focus-visible { outline: 2px solid #F3163F; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* Mapa de zonas (evento.html) */
+.map-zone .map-shape { transition: fill .2s, stroke .2s; }
+.map-zone.is-available { cursor: pointer; }
+.map-zone.is-available:hover .map-shape { fill: #B5103C; stroke: #B5103C; }
+.map-zone.is-selected { cursor: pointer; }
+.map-zone:focus { outline: none; }
+.map-zone:focus-visible .map-shape { stroke: #EDEDED; stroke-width: 3; }

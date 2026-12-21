@@ -1,0 +1,24 @@
+<svg style="background:#191718" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" role="group" aria-label="Mapa de zonas">
+    
+    <path d="M195,20 L405,20 L430,76 L170,76 Z" fill="#2E2B2D" stroke="#F3163F" stroke-width="2"/>
+    <text x="300" y="56" text-anchor="middle" fill="#EDEDED"
+          font-family="Conthrax, sans-serif" font-size="20" letter-spacing="3">ESCENARIO</text>
+      <g class="map-zone is-available" data-map-zone="campo-a" 
+         tabindex="0" role="button" aria-pressed="false" aria-label="Campo A, ">
+        <path class="map-shape" d="M44,96 H556 Q560,96 560,100 V282 Q560,286 556,286 H44 Q40,286 40,282 V100 Q40,96 44,96 Z" fill="#383536" stroke="#4A4647" stroke-width="2"/>
+        <g>
+          <text x="300" y="199" text-anchor="middle" fill="#EDEDED"
+                font-family="Conthrax, sans-serif" font-size="22">CAMPO A</text>
+          
+        </g>
+      </g>
+      <g class="map-zone is-available" data-map-zone="campo-b" 
+         tabindex="0" role="button" aria-pressed="false" aria-label="Campo B, ">
+        <path class="map-shape" d="M44,306 H556 Q560,306 560,310 V492 Q560,496 556,496 H44 Q40,496 40,492 V310 Q40,306 44,306 Z" fill="#383536" stroke="#4A4647" stroke-width="2"/>
+        <g>
+          <text x="300" y="409" text-anchor="middle" fill="#EDEDED"
+                font-family="Conthrax, sans-serif" font-size="22">CAMPO B</text>
+          
+        </g>
+      </g>
+  </svg>

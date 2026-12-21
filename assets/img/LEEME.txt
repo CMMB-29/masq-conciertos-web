@@ -1,0 +1,4 @@
+Coloca aquí las imágenes del proyecto (portadas de eventos, logo, fondos).
+
+Para usarlas, cambia las URLs de Unsplash en js/data.js y en index.html por rutas relativas, por ejemplo:
+  image: 'assets/img/neon-rhythms.jpg'

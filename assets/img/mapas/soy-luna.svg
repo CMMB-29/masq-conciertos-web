@@ -1,0 +1,62 @@
+<svg style="background:#191718" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 620" role="group" aria-label="Mapa de zonas">
+    
+    <path d="M206,20 H394 Q400,20 400,26 V84 Q400,90 394,90 H206 Q200,90 200,84 V26 Q200,20 206,20 Z" fill="#2E2B2D" stroke="#F3163F" stroke-width="2"/>
+    <text x="300" y="62" text-anchor="middle" fill="#EDEDED"
+          font-family="Conthrax, sans-serif" font-size="18" letter-spacing="3">ESCENARIO</text>
+      <g class="map-zone is-available" data-map-zone="platinum" 
+         tabindex="0" role="button" aria-pressed="false" aria-label="Platinum, ">
+        <path class="map-shape" d="M200,110 L400,110 L450,140 L525,190 L545,250 L545,335 L330,335 L330,250 L270,250 L270,335 L55,335 L55,250 L75,190 L150,140 Z" fill="#383536" stroke="#4A4647" stroke-width="2"/>
+        <g>
+          <text x="300" y="176" text-anchor="middle" fill="#EDEDED"
+                font-family="Conthrax, sans-serif" font-size="22">PLATINUM</text>
+          <text x="300" y="200" text-anchor="middle" fill="#EDEDED" opacity=".85"
+                font-family="Manrope, sans-serif" font-size="15">Numerado</text>
+        </g>
+      </g>
+      <g class="map-zone is-available" data-map-zone="vip" 
+         tabindex="0" role="button" aria-pressed="false" aria-label="VIP, ">
+        <path class="map-shape" d="M59,352 H256 Q260,352 260,356 V498 Q260,502 256,502 H59 Q55,502 55,498 V356 Q55,352 59,352 Z" fill="#383536" stroke="#4A4647" stroke-width="2"/>
+        <g>
+          <text x="157" y="423" text-anchor="middle" fill="#EDEDED"
+                font-family="Conthrax, sans-serif" font-size="22">VIP</text>
+          <text x="157" y="447" text-anchor="middle" fill="#EDEDED" opacity=".85"
+                font-family="Manrope, sans-serif" font-size="15">Numerado</text>
+        </g>
+      </g>
+      <g class="map-zone is-available" data-map-zone="vip" 
+         tabindex="0" role="button" aria-pressed="false" aria-label="VIP, ">
+        <path class="map-shape" d="M344,352 H541 Q545,352 545,356 V498 Q545,502 541,502 H344 Q340,502 340,498 V356 Q340,352 344,352 Z" fill="#383536" stroke="#4A4647" stroke-width="2"/>
+        <g>
+          <text x="443" y="423" text-anchor="middle" fill="#EDEDED"
+                font-family="Conthrax, sans-serif" font-size="22">VIP</text>
+          <text x="443" y="447" text-anchor="middle" fill="#EDEDED" opacity=".85"
+                font-family="Manrope, sans-serif" font-size="15">Numerado</text>
+        </g>
+      </g>
+      <g class="map-zone is-available" data-map-zone="popular" 
+         tabindex="0" role="button" aria-pressed="false" aria-label="Popular, ">
+        <path class="map-shape" d="M59,518 H256 Q260,518 260,522 V590 Q260,594 256,594 H59 Q55,594 55,590 V522 Q55,518 59,518 Z" fill="#383536" stroke="#4A4647" stroke-width="2"/>
+        <g>
+          <text x="157" y="552" text-anchor="middle" fill="#EDEDED"
+                font-family="Conthrax, sans-serif" font-size="22">POPULAR</text>
+          <text x="157" y="576" text-anchor="middle" fill="#EDEDED" opacity=".85"
+                font-family="Manrope, sans-serif" font-size="15">De pie</text>
+        </g>
+      </g>
+      <g class="map-zone is-available" data-map-zone="popular" 
+         tabindex="0" role="button" aria-pressed="false" aria-label="Popular, ">
+        <path class="map-shape" d="M344,518 H541 Q545,518 545,522 V590 Q545,594 541,594 H344 Q340,594 340,590 V522 Q340,518 344,518 Z" fill="#383536" stroke="#4A4647" stroke-width="2"/>
+        <g>
+          <text x="443" y="552" text-anchor="middle" fill="#EDEDED"
+                font-family="Conthrax, sans-serif" font-size="22">POPULAR</text>
+          <text x="443" y="576" text-anchor="middle" fill="#EDEDED" opacity=".85"
+                font-family="Manrope, sans-serif" font-size="15">De pie</text>
+        </g>
+      </g>
+    <g aria-label="Zona accesible para silla de ruedas">
+      <rect x="500" y="280" width="24" height="24" rx="4" fill="#EDEDED"/>
+      <circle cx="513" cy="285.5" r="2.2" fill="#191718"/>
+      <path d="M512 288.5 v6 h5 l2.5 5 M512 291.5 h4.5 M509.5 292 a5.2 5.2 0 1 0 6.5 7"
+            fill="none" stroke="#191718" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </svg>
